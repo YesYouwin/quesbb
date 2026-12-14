@@ -3,6 +3,9 @@ import Practice from './practice'
 import Library from './library'
 import About from './about'
 import SubjectQuestions from './libsub'
+import Login from './login'
+import AddQuestion from './addquestion'
+import RequireAuth from './components/RequiredAuth'
 
 function App() {
   return (
@@ -13,6 +16,15 @@ function App() {
         <Route path="/practice" element={<Practice />} />
         <Route path="/library" element={<Library />} />
         <Route path="/library/:subjectId" element={<SubjectQuestions />} />
+        <Route path="/login" element={<Login />} />
+        <Route
+          path="/add-question"
+          element={
+            <RequireAuth>
+              <AddQuestion />
+            </RequireAuth>
+          }
+        />
       </Routes>
     </BrowserRouter>
   )
