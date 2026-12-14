@@ -71,10 +71,19 @@ function SubjectQuestions() {
         {!loading && !errorMessage && !subject && <p>Subject not found.</p>}
 
         {subject && (
-          <div className="everythong">
-          <h1>{subject.subject_short_name}</h1>
-          <h2>{subject.subject_full_name}</h2>
-          <p className="description">{subject.des}</p>
+        <div className="everythong">
+          <div className="fkdoIknow">
+            <div className="top-padding">
+              <div className="description">
+                <h1>{subject.subject_short_name}</h1>
+                <h2>{subject.subject_full_name}</h2>
+                <p>{subject.des}</p>
+              </div>
+            </div>
+          </div>
+          
+          
+          
         
           {questions.length === 0 && <p>No questions yet.</p>}
         <div className="card-arranger">

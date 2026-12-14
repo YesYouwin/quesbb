@@ -8,15 +8,32 @@
     text-align: center;
 }
 
-/* Subject description */
+.top-padding {
+    padding: 20px;
+    background-color: lightyellow;
+    border-radius: 24px;
+    margin: 1px;
+    max-height: 370px;
+    box-sizing: border-box;  
+    text-align: center;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.2);
+    text-overflow:hide;
+    max-width: 700px;
+}
+.fkdoIknow {
+    justify-content: center;
+    text-align: center;
+    display: flex; 
+    justify-content: center; 
+    align-items: center;
+}
 .description {
     display: block;
-    background: bisque;
+    background: linear-gradient(to bottom, bisque,azure);
     color: black;
     padding: 16px 22px;
     margin: 20px auto 35px;
     border-radius: 14px;
-    max-width: 700px;
     font-weight: 500;
     width: fit-content;
     line-height: 1.6;
@@ -42,7 +59,6 @@
 }
 
 .unit-head {
-    background: linear-gradient(to bottom, #5287fa, #7fa6f8);
     color: black;
     padding: 12px;
     border-radius: 10px;
@@ -94,6 +110,7 @@
 
 /* Answer */
 .qa-answer {
+    font-weight: 500;
     font-size: 0.98rem;
     font-style: normal;
     line-height: 1.4;
@@ -133,7 +150,7 @@
 }
 
 .qa-answer code {
-    background: rgba(255, 255, 255, 0.6);
+    background: #ffdecd;
     padding: 3px 6px;
     border-radius: 5px;
 }

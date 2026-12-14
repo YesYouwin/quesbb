@@ -124,11 +124,7 @@ function AddQuestion() {
             <div className="admin-field">
               <div className="admin-label-row">
                 <label htmlFor="answer">Answer</label>
-                <button
-                  type="button"
-                  className="admin-button secondary small"
-                  onClick={() => setShowPreview((p) => !p)}
-                >
+                <button type="button" className="admin-button secondary small" onClick={() => setShowPreview((p) => !p)}>
                   {showPreview ? 'Hide preview' : 'Show preview'}
                 </button>
               </div>
