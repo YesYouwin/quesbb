@@ -1,44 +1,132 @@
+
+.everythong {
+    width: 100%;
+    max-width: 1400px;
+    margin: 0 auto;
+    padding: 20px;
+    box-sizing: border-box;
+    text-align: center;
+}
+
+/* Subject description */
+.description {
+    display: block;
+    background: azure;
+    color: black;
+    padding: 16px 22px;
+    margin: 20px auto 35px;
+    border-radius: 14px;
+    max-width: 700px;
+    font-weight: 500;
+    width: fit-content;
+    line-height: 1.6;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.12);
+}
+
+/* Questions grid */
+.card-arranger {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 380px), 1fr));
+    gap: 24px;
+    align-items: start;
+    width: 100%;
+    margin: 30px auto;
+}
+
+/* Each unit */
+.card-arranger section {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+    min-width: 0;
+}
+
+.unit-head {
+    background: bisque;
+    color: black;
+    padding: 12px;
+    border-radius: 10px;
+    margin: 0 0 5px;
+}
+
+/* Question cards */
 .qa-card {
     display: flex;
     flex-direction: column;
-    padding: 16px;
-    background-color:brown;
-    color: white;
-    border-radius: 12px;
-    margin: 5px;
-    width: 400px;
-    min-height: 200px;
+    padding: 22px;
+    background:  bisque;
+    color: #20202a;
+    border-radius: 14px;
+    width: 100%;
+    min-height: 0;
     box-sizing: border-box;
-    text-align: center;
-    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.2);
-    text-overflow:hide;
+    text-align: left;
+    box-shadow: 0 4px 16px rgba(0, 0, 0, 0.12);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+    overflow-wrap: anywhere;
 }
 
-.card-arranger {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 20px;
-    justify-content: center;
-    text-align: center;
-    flex-direction: grid;
+.qa-card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 22px rgba(0, 0, 0, 0.17);
 }
 
+/* Question */
 .qa-question {
-    font-weight: bolder;
+    font-weight: 700;
+    font-size: 1.05rem;
+    line-height: 1.6;
+    margin: 0 0 16px;
+    padding-bottom: 12px;
+    border-bottom: 1px solid rgba(0, 0, 0, 0.15);
+}
+
+/* XP label */
+.qa-xp {
+    display: inline-block;
+    font-size: 0.8rem;
+    color: #694c22;
+    background: rgba(255, 255, 255, 0.65);
+    padding: 3px 9px;
     border-radius: 20px;
+    white-space: nowrap;
 }
 
+/* Answer */
 .qa-answer {
-    font-style:italic
+    font-size: 0.98rem;
+    font-style: normal;
+    line-height: 1.85;
+    margin: 0;
+    white-space: pre-wrap;
+    overflow-wrap: anywhere;
+    color: #383641;
 }
 
+/* Back button */
+.back_but {
+    display: inline-block;
+    margin: 15px;
+    text-decoration: none;
+}
+
+/* Mobile */
 @media (max-width: 600px) {
-  .qa-card {
-    width: 90%;
-    margin: 10px;
-  }
-}
+    .everythong {
+        padding: 12px;
+    }
 
-.everythong {
-    text-align: center;
+    .card-arranger {
+        grid-template-columns: 1fr;
+        gap: 18px;
+    }
+
+    .qa-card {
+        padding: 18px;
+    }
+
+    .description {
+        width: 100%;
+        box-sizing: border-box;
+    }
 }

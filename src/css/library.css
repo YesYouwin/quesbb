@@ -12,6 +12,7 @@
   flex-direction: grid;
 }
 
+
 .card {
   display: flex;
   flex-direction: column;
@@ -42,7 +43,7 @@
 }
 
 .inner-card {
-    background: linear-gradient(to bottom, bisque,azure);;
+    background: linear-gradient(to bottom, bisque,azure);
 }
 
 .des {

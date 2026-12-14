@@ -72,6 +72,7 @@ function SubjectQuestions() {
           <div className="everythong">
           <h1>{subject.subject_short_name}</h1>
           <h2>{subject.subject_full_name}</h2>
+          <p className="description">{subject.des}</p>
         
           {questions.length === 0 && <p>No questions yet.</p>}
         <div className="card-arranger">
