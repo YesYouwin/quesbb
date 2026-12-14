@@ -29,7 +29,7 @@ html, body, #root {
 body {
     min-height: 100vh;
     margin: 0;
-    background: linear-gradient(180deg, #fcb28c 0%, #f8c6aa 45%, #f4dfd6 100%);
+    background: linear-gradient(180deg, #fcb28c 0%, #f8c6aa 100%, #f4dfd6 45%);
     color: var(--text);
     font-family: Inter, "Segoe UI", Arial, sans-serif;
 }

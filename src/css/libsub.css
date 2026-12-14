@@ -11,7 +11,7 @@
 /* Subject description */
 .description {
     display: block;
-    background: azure;
+    background: bisque;
     color: black;
     padding: 16px 22px;
     margin: 20px auto 35px;
@@ -42,7 +42,7 @@
 }
 
 .unit-head {
-    background: bisque;
+    background: linear-gradient(to bottom, #5287fa, #7fa6f8);
     color: black;
     padding: 12px;
     border-radius: 10px;
@@ -54,7 +54,7 @@
     display: flex;
     flex-direction: column;
     padding: 22px;
-    background:  bisque;
+    background:#ffc7aa;
     color: #20202a;
     border-radius: 14px;
     width: 100%;
@@ -96,11 +96,46 @@
 .qa-answer {
     font-size: 0.98rem;
     font-style: normal;
-    line-height: 1.85;
+    line-height: 1.4;
     margin: 0;
     white-space: pre-wrap;
     overflow-wrap: anywhere;
     color: #383641;
+}
+.qa-answer strong {
+    font-weight: 700;
+    color: #29213d;
+}
+
+.qa-answer em {
+    color: #51416b;
+}
+
+.qa-answer p { margin: 0px;}
+
+.qa-answer ul,
+.qa-answer ol {
+    padding-left: 22px;
+    margin: 2px 0 6px;
+}
+
+.qa-answer li {
+    margin: 0;
+    padding: 0;
+    line-height: 1.4;
+}
+
+.qa-answer h1,
+.qa-answer h2,
+.qa-answer h3 {
+    margin: 10px 0;
+    color: #29213d;
+}
+
+.qa-answer code {
+    background: rgba(255, 255, 255, 0.6);
+    padding: 3px 6px;
+    border-radius: 5px;
 }
 
 /* Back button */

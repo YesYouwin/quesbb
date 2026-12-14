@@ -4,6 +4,8 @@ import Layout from './components/Layout'
 import supabase from './supabase'
 import './css/libsub.css'
 import { useMemo } from 'react'
+import ReactMarkdown from 'react-markdown'
+import remarkGfm from 'remark-gfm'
 
 type Question = {
   question: string
@@ -83,7 +85,11 @@ function SubjectQuestions() {
             
             <div className="qa-card" key={i}>
               <p className="qa-question"> Q. {q.question} <span className="qa-xp">[{q.xp} XP]</span></p>
-              <p className="qa-answer"> {q.answer}</p>
+              <div className="qa-answer">
+                  <ReactMarkdown remarkPlugins={[remarkGfm]}>
+                      {q.answer}
+                  </ReactMarkdown>
+              </div>
               </div>
           ))}
         </section>
